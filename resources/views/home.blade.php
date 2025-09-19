@@ -7,6 +7,6 @@
     <title>Document</title>
 </head>
 <body>
-<h1>My first Laravel Website </h1>
+<h1>My first Laravel Website nhbg</h1>
 </body>
 </html>
