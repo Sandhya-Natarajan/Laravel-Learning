@@ -9,5 +9,9 @@
 <body>
 <h1>User Details</h1>
 <p>This is the current user name {{$name}}</p>
+@if($name=="molu")
+<p>He is the authorised person</p
+@endif
+
 </body>
 </html>

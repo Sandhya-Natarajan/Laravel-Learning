@@ -7,7 +7,9 @@
     <title>Document</title>
 </head>
 <body>
+<x-message-banner msg="User signup successfully."/>
+
 <h1>User Details</h1>
-<p>This is the current user name {{$name}}
+<p>This is the current user name</p>
 </body>
 </html>

@@ -2,6 +2,8 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\StudentController;
+
 
 Route::get('/', function () {
     return view('home');
@@ -19,12 +21,9 @@ Route::get('/home', function () {
 
 route::view('/about','about');
 
-route::view('/service','service');
-
-//Route::redirect('/about', '/service', 301);
-
 route::get('/user',[UserController::class,'getUser']);
 route::get('/userdetails/{name}',[UserController::class,'aboutUser']);
 route::view('/about-login','admin.index');
-
+route::view('/user-form','user-form');
+Route::post('/add-student', [StudentController::class, 'addStudent']);
 
