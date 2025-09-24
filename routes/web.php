@@ -27,3 +27,24 @@ route::view('/about-login','admin.index');
 route::view('/user-form','user-form');
 Route::post('/add-student', [StudentController::class, 'addStudent']);
 
+Route::controller(StudentController::class)->group(function()
+{
+
+Route::get('show','show');
+Route::get('add','add');
+Route::get('delete','delete');
+Route::get('about/{name}/','about');
+
+});
+
+Route::view('mdlware/','mdlware');
+
+Route::view('login', 'admin.index');
+
+Route::post('login', [UserController::class, 'login']);
+
+Route::view('profile', 'admin.profile');
+
+Route::get('/admin/logout', [UserController::class, 'logout']);
+
+Route::get('search', [StudentController::class,'search']);

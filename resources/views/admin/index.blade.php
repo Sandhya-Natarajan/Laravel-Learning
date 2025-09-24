@@ -8,5 +8,11 @@
 </head>
 <body>
     <h1>User Login Page</h1>
+    <form method="post" action="login">
+        @csrf
+        <input type="text" placeholder="Enter User" name="user"><br/><br/>
+        <input type="password" placeholder="Enter the password" name="password"><br/><br/>
+        <button>Login</button>
+    </form>
 </body>
 </html>
